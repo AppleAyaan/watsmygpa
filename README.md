@@ -47,7 +47,7 @@
     
 -   **👨‍🎓 UW-Focused**: designed specifically for waterloo students
     
--   **🔐 Privacy-First**: all calculations run locally, no transcripts stored
+-   **🔐 Privacy-First**: all calculations run locally, no transcripts stored.
     
 -   **💨 Fast & Lightweight**: no sign-up, no bloat, straight to the point.
 
